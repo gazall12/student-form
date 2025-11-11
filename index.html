@@ -1,0 +1,121 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Purple & White Form</title>
+  <style>
+    /* General styling */
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f5f3ff; /* light lavender background */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    /* Form container */
+    .form-container {
+      background: #ffffff;
+      border-radius: 16px;
+      box-shadow: 0 8px 25px rgba(108, 63, 255, 0.15);
+      padding: 40px 30px;
+      width: 360px;
+      text-align: center;
+    }
+
+    h2 {
+      color: #6c4cff; /* purple heading */
+      margin-bottom: 25px;
+    }
+
+    /* Form fields */
+    .form-group {
+      text-align: left;
+      margin-bottom: 18px;
+    }
+
+    label {
+      display: block;
+      font-size: 14px;
+      color: #5b21b6; /* darker purple for labels */
+      margin-bottom: 6px;
+    }
+
+    input, textarea, select {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-size: 14px;
+      outline: none;
+      transition: all 0.3s ease;
+    }
+
+    input:focus, textarea:focus, select:focus {
+      border-color: #6c4cff;
+      box-shadow: 0 0 4px rgba(108, 63, 255, 0.4);
+    }
+
+    /* Button */
+    .btn {
+      background-color: #6c4cff;
+      color: white;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: 0.3s ease;
+      width: 100%;
+      margin-top: 8px;
+    }
+
+    .btn:hover {
+      background-color: #5a3ae0;
+      transform: translateY(-1px);
+    }
+
+    /* Extra small text */
+    .note {
+      margin-top: 12px;
+      font-size: 13px;
+      color: #7e22ce;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Contact Us</h2>
+    <form>
+      <div class="form-group">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Enter your full name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+      </div>
+
+      <div class="form-group">
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" placeholder="What is this about?" required>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" rows="4" placeholder="Type your message..." required></textarea>
+      </div>
+
+      <button class="btn" type="submit">Send Message</button>
+      <div class="note">We’ll get back to you soon 💜</div>
+    </form>
+  </div>
+</body>
+</html>
